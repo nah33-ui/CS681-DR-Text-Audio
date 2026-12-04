@@ -122,7 +122,7 @@ Structured report consistency: 100% follow the format, and 81.2% are fully inter
 
 ## Team
 
-- **[Student 1 Name]**: text generation with MedGemma, prompt design, text evaluation
-- **[Student 2 Name]**: speech synthesis, audio evaluation, Gradio integration
+- **Nahel Wajih Alzahrani**: text generation with MedGemma, prompt design, text evaluation
+- **Sawsan Hussaim Nuli**: speech synthesis, audio evaluation, Gradio integration
 
 Course: CS-681 Generative AI, King Abdulaziz University.
